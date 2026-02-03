@@ -1,0 +1,3 @@
+[submodule "subModules/rest-client"]
+	path = subModules/rest-client
+	url = git@github.com:a-eberle/rest-client.git

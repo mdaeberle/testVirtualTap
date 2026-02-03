@@ -1,0 +1,3 @@
+nicegui
+./subModules/rest-client[cli]
+python-dotenv
